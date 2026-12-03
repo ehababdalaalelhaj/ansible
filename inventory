@@ -1,9 +1,0 @@
-[balancers]
-serverc
-[prod]
-serverb
-[dev]
-servera
-[webservers:children]
-balancers
-prod
