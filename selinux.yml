@@ -1,0 +1,8 @@
+---
+- name: RHEL System Role — SELinux Configuration
+  hosts: all
+  vars:
+    selinux_state: enforcing
+    selinux_policy: targeted
+  roles:
+    - role: redhat.rhel_system_roles.selinux  
