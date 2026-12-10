@@ -1,9 +1,0 @@
----
-- name: Timesync Roles
-  hosts: all
-  vars:
-    timesync_ntp_servers:
-      - hostname: 192.168.122.1
-        iburst: true
-  roles:
-    - role: redhat.rhel_system_roles.timesync      

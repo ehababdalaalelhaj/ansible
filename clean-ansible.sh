@@ -11,10 +11,11 @@ fi
 
 # Define items to keep
 KEEP_ARGS=(
-    ! -name '*.yml'
-    ! -name 'inventory'
-    ! -name 'ansible.cfg'
-    ! -name 'cleanup.sh' # Prevents the script from deleting itself
+    ! -name 'README.md'
+    ! -name '.gitignore'
+    ! -name '.git'
+    ! -name 'instructions.txt'
+    ! -name 'clean-ansible.sh' # Prevents the script from deleting itself
 )
 
 echo "Target directory: $(realpath "$TARGET_DIR")"
