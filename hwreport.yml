@@ -1,0 +1,34 @@
+---
+- name: HWReport to /root/hwreport.txt
+  hosts: all
+  tasks:
+    - name: Removing any old /root/hwreport.txt
+      ansible.builtin.file:
+        path: /root/hwreport.txt
+        state: absent
+
+    - name: Download empty file to /root/hw.txt
+      ansible.builtin.get_url:
+        url: http://192.168.8.150/rhel10/yml/hwreport.empty
+        dest: /root/hwreport.txt
+
+    - name: Poupulate hwreport
+      ansible.builtin.lineinfile:
+        path: /root/hwreport.txt
+        regexp: "{{ item.regexp }}"
+        line: "{{ item.line}}"
+      loop:
+       - regexp: '^HOST='
+         line: HOST={{ ansible_facts['fqdn'] }}
+       - regexp: '^MEMORY='
+         line: MEMORY={{ ansible_facts['memtotal_mb'] }} 
+       - regexp: '^BIOS='
+         line: BIOS={{ ansible_facts['bios_version'] }}  
+       - regexp: '^DISK_SIZE_VDA='
+         line: DISK_SIZE_VDA={{ ansible_facts['devices']['vda']['size'] | default('NONE',true) }}               
+       - regexp: '^DISK_SIZE_VDB='
+         line: DISK_SIZE_VDB={{ ansible_facts['devices']['vdb']['size'] | default('NONE',true) }}                
+       - regexp: '^DISK_SIZE_VDC='
+         line: DISK_SIZE_VDC={{ ansible_facts['devices']['vdc']['size'] | default('NONE',true) }}                
+       - regexp: '^DISK_SIZE_VDE='
+         line: DISK_SIZE_VDE={{ ansible_facts['devices']['vde']['size'] | default('NONE',true) }}                

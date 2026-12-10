@@ -1,0 +1,72 @@
+users:
+  - name: alice
+    uid: 2001
+    group: developers
+    comment: "Alice Smith - Admin"
+    shell: /bin/bash
+
+  - name: bob
+    uid: 2002
+    group: developers
+    comment: "Bob Jones - Developer"
+    shell: /bin/bash
+
+  - name: charlie
+    uid: 2003
+    group: operators
+    comment: "Charlie Brown - Operator"
+    shell: /sbin/nologin
+
+  - name: diana
+    uid: 2004
+    group: developers
+    comment: "Diana Prince - DevOps"
+    shell: /bin/bash
+
+  - name: mona
+    uid: 2005
+    group: operators
+    comment: "Mona Any - Operator"
+    shell: /bin/bash
+    
+  - name: randy
+    uid: 2006
+    group: operators
+    comment: "Randy John- Operator"
+    shell: /sbin/nologin
+
+  - name: frank
+    uid: 2007
+    group: admins
+    comment: "Frank Castle - Admin"
+    shell: /bin/bash
+
+  - name: grace
+    uid: 2008
+    group: admins
+    comment: "Grace Hopper - Admin"
+    shell: /bin/bash
+
+  - name: henry
+    uid: 2009
+    group: admins
+    comment: "Henry Cavill - Admin"
+    shell: /bin/bash
+
+  - name: ivy
+    uid: 2010
+    group: dbas
+    comment: "Ivy League - DBA"
+    shell: /bin/bash
+
+  - name: jack
+    uid: 2011
+    group: dbas
+    comment: "Jack Ryan - DBA"
+    shell: /bin/bash
+
+  - name: kara
+    uid: 2012
+    group: admins
+    comment: "Kara Danvers - Operator"
+    shell: /sbin/nologin

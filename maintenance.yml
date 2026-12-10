@@ -1,0 +1,10 @@
+---
+- name: Create Crone for user bob
+  hosts: all
+  tasks:
+    - name: Ensure a job that runs 
+      ansible.builtin.cron:
+        name: "check dirs"
+        minute: "*/1"
+        job: "echo date > /root/crone.txt"
+        user: root

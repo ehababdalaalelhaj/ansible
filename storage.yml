@@ -1,0 +1,64 @@
+---
+- name: Create Storage Solution
+  hosts: all
+  tasks:
+    - name: Create Partition using parted
+      community.general.parted:
+        device: /dev/vdb
+        number: 1
+        part_start: 0%
+        part_end: 100%
+        flags: [lvm]
+        state: present
+
+    - name: Create pvs using lpv
+      community.general.lvm_pv:
+        device: /dev/vdb1
+        state: present
+
+    - name: Create vg using lvg
+      community.general.lvg:
+        vg: vgdata
+        pvs: /dev/vdb1
+        pvresize: true
+
+    - name: Create lvol using lvol  
+      block:
+        - name: Create 1500M lvol
+          community.general.lvol:
+            lv: lvdata
+            vg: vgdata
+            size: 1500M
+            state: present
+
+      rescue:
+        - name: Show Failure Message
+          ansible.builtin.debug:
+            msg: "Can not create 1500M lvol down to 800M"
+
+        - name: Create 800M lvol
+          community.general.lvol:
+            lv: lvdata
+            vg: vgdata
+            size: 800M
+
+
+    - name: Create /data directory
+      ansible.builtin.file:
+        path: /data
+        state: directory
+        owner: root
+        group: root
+
+    - name: Create xfs file system on /dev/vgdata/lvdata
+      community.general.filesystem:
+        device: /dev/vgdata/lvdata
+        fstype: xfs
+        state: present
+
+    - name: Mount /dev/vgdata/lvdata to /data
+      ansible.posix.mount:
+        path: /data
+        src: /dev/vgdata/lvdata
+        fstype: xfs
+        state: mounted    
