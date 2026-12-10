@@ -1,5 +1,0 @@
----
-- name: webserver roles
-  hosts: web
-  roles:
-    - role: webserver
