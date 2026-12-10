@@ -1,0 +1,10 @@
+---
+- name: Use phpinfor 
+  hosts: web
+  roles:
+    - role: PHPInfo
+
+- name: Use HAProxy
+  hosts: balancers
+  roles:
+    - role: HAProxy

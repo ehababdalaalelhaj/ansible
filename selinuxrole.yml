@@ -1,0 +1,15 @@
+---
+- name: SElinux roles
+  hosts: all
+  vars:
+    selinux_policy: targeted
+    selinux_state: enforcing
+    selinux_fcontexts:
+      - target: '/var/www/html(/.*)?'
+        setype: 'httpd_sys_content_t'
+        ftype: d
+        state: present
+    selinux_restore_dirs:
+      - /var/www/html   
+  roles:
+    - role: redhat.rhel_system_roles.selinux    

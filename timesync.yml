@@ -1,0 +1,10 @@
+---
+- name: TimeSync
+  hosts: all
+  vars:
+    timesync_ntp_servers:
+      - hostname: time.google.com
+        iburst: true
+
+  roles:
+    - redhat.rhel_system_roles.timesync
