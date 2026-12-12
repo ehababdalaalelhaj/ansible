@@ -1,0 +1,10 @@
+[dev]
+servera.lab.com
+[web]
+serverb.lab.com
+[balancers] 
+serverc.lab.com
+
+[prod:children]
+web
+balancers
