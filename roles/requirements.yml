@@ -1,0 +1,6 @@
+---
+roles:
+  - src: http://192.168.8.150/rhel10/phpinfo.tar
+    name: PHPInfo
+  - src: http://192.168.8.150/rhel10/haproxy.tar.gz
+    name: HAProxy 
