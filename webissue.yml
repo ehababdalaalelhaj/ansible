@@ -1,5 +1,0 @@
----
-- name: webissue
-  hosts: all
-  roles:
-    - role: webissue
