@@ -5,8 +5,8 @@
 .vault_password
 
 # Ignore everything inside labcollections EXCEPT requirements.yml
-labcollections/*
-!labcollections/requirements.yml
+collections/*
+!collections/requirements.yml
 
 # Ignore everything inside roles EXCEPT requirements.yml
 roles/*
