@@ -1,0 +1,11 @@
+---
+- name: using phpinfo roles
+  hosts: web
+  roles:
+    - role: phpinfo
+
+- name: using haproxy
+  hosts: balancers
+  roles:
+    - role: haproxy
+      
