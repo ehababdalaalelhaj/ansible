@@ -1,0 +1,22 @@
+---
+- name: create yum repository
+  hosts: all
+  tasks:
+    - name: create baseos
+      ansible.builtin.yum_repository:
+        name: BaseOS
+        description: baseos
+        enabled: true
+        baseurl: http://192.168.8.150/rhel10/BaseOS
+        gpgcheck: true
+        gpgkey:  http://192.168.8.150/rhel10/RPM-GPG-KEY-redhat-release
+        state: present
+    - name: create baseos
+      ansible.builtin.yum_repository:
+        name: AppStream
+        description: appstream
+        enabled: true
+        baseurl: http://192.168.8.150/rhel10/AppStream
+        gpgcheck: true
+        gpgkey:  http://192.168.8.150/rhel10/RPM-GPG-KEY-redhat-release
+        state: present
