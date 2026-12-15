@@ -1,5 +1,0 @@
----
-- name: uses frontpage role
-  hosts: dev
-  roles:
-    - role: frontpage

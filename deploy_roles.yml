@@ -1,9 +1,0 @@
----
-- name: apply to balancer
-  hosts: balancers
-  roles:
-    - role: haproxy
-- name: apply to web
-  hosts: web
-  roles:
-    - role: phpinfo    

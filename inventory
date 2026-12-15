@@ -1,8 +1,8 @@
 [dev]
-servera.lab.com
+servera.lab.com 
 [web] 
-serverb.lab.com
-[balancers]
+serverb.lab.com 
+[balancers] 
 serverc.lab.com 
 [prod] 
 serverb.lab.com 
