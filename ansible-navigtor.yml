@@ -1,0 +1,10 @@
+---
+ansible-navigator:
+  execution-environment:
+    image:
+    pull:
+      policy: missing
+  playbook-artifact:
+    enable: false
+
+  mode: stdout      
