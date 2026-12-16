@@ -1,0 +1,22 @@
+---
+- name: create issue file
+  hosts: all
+  tasks:
+    - name: create issue for servera
+      ansible.builtin.copy:
+        dest: /etc/issue
+        content: "Sandbox"
+      when: inventory_hostname == "servera.lab.com"
+
+    - name: create issue for serverb
+      ansible.builtin.copy:
+        dest: /etc/issue
+        content: "Production Web"
+      when: inventory_hostname == "serverb.lab.com"     
+
+     
+    - name: create issue for serverc
+      ansible.builtin.copy:
+        dest: /etc/issue
+        content: "Production Balancer"
+      when: inventory_hostname == "serverc.lab.com"     
