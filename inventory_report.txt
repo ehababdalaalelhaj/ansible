@@ -1,0 +1,11 @@
+@all:
+  |--@ungrouped:
+  |--@live:
+  |  |--serverc.lab.com
+  |--@proxies:
+  |  |--serverc.lab.com
+  |--@frontends:
+  |  |--@staging:
+  |  |  |--servera.lab.com
+  |  |--@qa:
+  |  |  |--serverb.lab.com

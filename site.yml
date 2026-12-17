@@ -1,0 +1,10 @@
+---
+- name: phpdemo role
+  hosts: frontends
+  roles:
+    - role: phpdemo
+
+- name: haproxy role
+  hosts: frontends
+  roles:
+    - role: haproxy  

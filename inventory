@@ -1,0 +1,11 @@
+[staging]
+servera.lab.com
+[qa]
+serverb.lab.com
+[live]
+serverc.lab.com
+[proxies]
+serverc.lab.com
+[frontends:children]
+staging
+qa

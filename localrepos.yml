@@ -1,0 +1,28 @@
+---
+- name: create repos
+  hosts: all
+  tasks:
+    - name: create baseos
+      ansible.builtin.yum_repository:
+        name: r10-base-local
+        description: RHEL 10 Base Local
+        baseurl: http://192.168.8.150/rhel10/BaseOS
+        enabled: true
+        gpgcheck: true
+        gpgkey: http://192.168.8.150/rhel10/RPM-GPG-KEY-redhat-release
+        state: present
+
+    - name: create appstream
+      ansible.builtin.yum_repository:
+        name: r10-apps-local
+        description: RHEL 10 Apps Local
+        baseurl: http://192.168.8.150/rhel10/AppStream
+        enabled: true
+        gpgcheck: true
+        gpgkey: http://192.168.8.150/rhel10/RPM-GPG-KEY-redhat-release
+        state: present 
+
+    - name: install vim to check
+      ansible.builtin.dnf:
+        name: vim
+        state: present    

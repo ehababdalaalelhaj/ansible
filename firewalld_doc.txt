@@ -1,0 +1,103 @@
+[?1h=> ANSIBLE.POSIX.FIREWALLD    (/home/ehab/ansible/collections/ansible_collections/ansible/p[m[7m>[27m
+[m
+        This module allows for addition or deletion of services and[m
+        ports (either TCP or UDP) in either running or permanent[m
+        firewalld rules.[m
+[m
+OPTIONS (= is mandatory):[m
+[m
+- forward[m
+        The forward setting you would like to enable/disable to/from[m
+        zones within firewalld.[m
+        This option only is supported by firewalld v0.9.0 or later.[m
+        Note that the option type is changed to bool in ansible.posix[m
+        version 2.0.0 and later.[m
+        default: null[m
+        type: bool[m
+[m
+- icmp_block[m
+        The ICMP block you would like to add/remove to/from a zone in[m
+        firewalld.[m
+        default: null[m
+        type: str[m
+[m
+- icmp_block_inversion[m
+        Enable/Disable inversion of ICMP blocks for a zone in firewalld.[m
+        Note that the option type is changed to bool in ansible.posix[m
+        version 2.0.0 and later.[m
+        default: null[m
+        type: bool[m
+[m
+- immediate[m
+        Whether to apply this change to the runtime firewalld[m
+        configuration.[m
+        Defaults to `true' if `permanent=false'.[m
+:[K[H[2J[H[H[2J[H> ANSIBLE.POSIX.FIREWALLD    (/home/ehab/ansible/collections/ansible_collections/ansible/p[m[7m>[27m
+[m
+        This module allows for addition or deletion of services and[m
+        ports (either TCP or UDP) in either running or permanent[m
+        firewalld rules.[m
+[m
+OPTIONS (= is mandatory):[m
+[m
+- forward[m
+        The forward setting you would like to enable/disable to/from[m
+        zones within firewalld.[m
+        This option only is supported by firewalld v0.9.0 or later.[m
+        Note that the option type is changed to bool in ansible.posix[m
+        version 2.0.0 and later.[m
+        default: null[m
+        type: bool[m
+[m
+- icmp_block[m
+        The ICMP block you would like to add/remove to/from a zone in[m
+        firewalld.[m
+        default: null[m
+        type: str[m
+[m
+- icmp_block_inversion[m
+        Enable/Disable inversion of ICMP blocks for a zone in firewalld.[m
+        Note that the option type is changed to bool in ansible.posix[m
+        version 2.0.0 and later.[m
+        default: null[m
+        type: bool[m
+[m
+- immediate[m
+        Whether to apply this change to the runtime firewalld[m
+        configuration.[m
+        Defaults to `true' if `permanent=false'.[m
+:[K[H[2J[H[H[2J[H> ANSIBLE.POSIX.FIREWALLD    (/home/ehab/ansible/collections/ansible_collections/ansible/p[m[7m>[27m
+[m
+        This module allows for addition or deletion of services and[m
+        ports (either TCP or UDP) in either running or permanent[m
+        firewalld rules.[m
+[m
+OPTIONS (= is mandatory):[m
+[m
+- forward[m
+        The forward setting you would like to enable/disable to/from[m
+        zones within firewalld.[m
+        This option only is supported by firewalld v0.9.0 or later.[m
+        Note that the option type is changed to bool in ansible.posix[m
+        version 2.0.0 and later.[m
+        default: null[m
+        type: bool[m
+[m
+- icmp_block[m
+        The ICMP block you would like to add/remove to/from a zone in[m
+        firewalld.[m
+        default: null[m
+        type: str[m
+[m
+- icmp_block_inversion[m
+        Enable/Disable inversion of ICMP blocks for a zone in firewalld.[m
+        Note that the option type is changed to bool in ansible.posix[m
+        version 2.0.0 and later.[m
+        default: null[m
+        type: bool[m
+[m
+- immediate[m
+        Whether to apply this change to the runtime firewalld[m
+        configuration.[m
+        Defaults to `true' if `permanent=false'.[m
+:[K
