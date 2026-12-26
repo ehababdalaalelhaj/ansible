@@ -1,0 +1,6 @@
+single_user:
+  - name: anna
+    uid: 2010
+    group: developers
+    comment: "Anna Bob - Developer"
+    shell: /bin/bash
