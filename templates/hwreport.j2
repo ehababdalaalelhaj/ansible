@@ -1,0 +1,8 @@
+# Hardware report
+HOST= {{ ansible_facts['fqdn']}}
+TOTAL_MEMORY= {{ ansible_facts['memtotal_mb'] }}
+BIOS_VERSION= {{ ansible_facts['bios_version'] }}
+DISK_SIZE_SDA= {{ ansible_facts['devices']['sda']['size'] | default('NONE',true) }}
+DISK_SIZE_SDB= {{ ansible_facts['devices']['sdb']['size'] | default('NONE',true) }}
+DISK_SIZE_SDC= {{ ansible_facts['devices']['sdc']['size'] | default('NONE',true) }}
+

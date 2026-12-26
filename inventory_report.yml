@@ -1,0 +1,8 @@
+---
+- name: create hwreport
+  hosts: all
+  tasks:
+    - name: use template
+      ansible.builtin.template:
+        src: hwreport.j2
+        dest: /etc/hwreport.txt
