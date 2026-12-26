@@ -1,0 +1,12 @@
+---
+- name: hardening
+  hosts: all
+  vars:
+    selinux_policy: targeted
+    selinux_state: enforcing
+    selinux_booleans:
+      - name: httpd_can_network_connect
+        state: true
+        persistent: true
+  roles:
+    - role: redhat.rhel_system_roles.selinux

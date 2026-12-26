@@ -1,0 +1,5 @@
+---
+- name: using portal role
+  hosts: dev,test
+  roles:
+    - role: portal

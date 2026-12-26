@@ -1,0 +1,10 @@
+---
+- name: infopage
+  hosts: webservers
+  roles:
+    - role: infopage
+
+- name: frontdoor
+  hosts: balancers
+  roles:
+    - role: frontdoor    

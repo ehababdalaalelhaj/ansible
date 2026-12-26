@@ -1,0 +1,5 @@
+---
+- name: infopage
+  src: http://192.168.0.206/rhel10/phpinfo.tar
+- name: frontdoor
+  src: http://192.168.0.206/rhel10/haproxy.tar.gz  
